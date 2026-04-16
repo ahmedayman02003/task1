@@ -1,0 +1,25 @@
+.container {
+  width: 100%;
+}
+
+.mainphoto {
+  display: inline-block;
+  width: 48%;
+  vertical-align: top;
+}
+
+.mainphoto img {
+  width: 100%;
+}
+
+.form-section {
+  display: inline-block;
+  width: 48%;
+  vertical-align: top;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+

@@ -1,0 +1,57 @@
+/* styleForTask2  */
+/* إزالة المسافات الافتراضية */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ستايل الهيدر الغامق */
+.header {
+  background-color: #111a24;
+  padding: 20px 30px;
+}
+
+.header h1 {
+  color: #cca43b;
+  margin: 0;
+  font-family: "Times New Roman", serif;
+}
+
+.header p {
+  color: #a0aab5;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.main-content {
+  background-color: #4b6b9e;
+}
+
+.column {
+  display: inline-block;
+  width: 49%;
+  vertical-align: top;
+}
+
+.row {
+  border-bottom: 2px solid #3f5d8a;
+}
+
+.text {
+  display: inline-block;
+  width: 45%;
+  font-weight: bold;
+  font-size: 14px;
+  font-family: monospace;
+  font-style: italic;
+  font-size: 14px;
+  color: #000;
+  vertical-align: top;
+  margin-top: 50px;
+}
+
+.row img {
+  display: inline-block;
+  width: 49%;
+  height: 220px;
+}
